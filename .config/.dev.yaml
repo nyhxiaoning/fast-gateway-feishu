@@ -7,8 +7,8 @@ MONGODB_CONFIG:
   name: 'fast_gateway_test' # 自定义次数据库链接名称
   type: mongodb # 数据库链接类型
   url: 'mongodb://localhost:27017' # 数据库链接地址
-  username: 'admin' # 数据库链接用户名
-  password: '123456' # 数据库链接密码
+  username: 'henry' # 数据库链接用户名
+  password: 'nyh123' # 数据库链接密码
   database: 'fast_gateway_test' # 数据库名
   entities: 'mongo' # 自定义加载类型
   logging: false # 数据库打印日志
@@ -21,7 +21,7 @@ MYSQL_CONFIG:
   type: 'mysql'
   host: 'localhost'
   port: 3306
-  username: 'root'
+  username: 'henry'
   password: 'nyh123'
   database: 'henrytest'
   entities: 'mysql' # 这里的命名一定要跟 MongoDB 里面的配置命名区分开
@@ -30,7 +30,7 @@ MYSQL_CONFIG:
 REDIS_CONFIG:
   host: 'localhost' # redis 链接
   port: 6379 # redis 端口
-  auth: '' # redis 连接密码，没有显式设置都是空
+  auth: '123456' # redis 连接密码，没有显式设置都是空
   db: 1 # redis 数据库，0开始
 
 FEISHU_CONFIG:

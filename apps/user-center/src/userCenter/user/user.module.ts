@@ -9,9 +9,10 @@ import { UserRoleModule } from '../user-role/user-role.module';
 import { RoleModule } from '../role/role.module';
 import { PrivilegeModule } from '../privilege/privilege.module';
 import { FeishuService } from './feishu/feishu.service';
+import { FeishuController } from './feishu/feishu.controller';
 
 @Module({
-  controllers: [UserController],
+  controllers: [UserController,FeishuController],
   providers: [...UserProviders, UserService, FeishuService],
   imports: [
     forwardRef(() => DatabaseModule),

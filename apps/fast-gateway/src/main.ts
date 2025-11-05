@@ -59,6 +59,7 @@ async function bootstrap() {
 
   // 启动服务
   await app.listen(8087);
+  console.log(`网关层服务内容：服务启动成功，请访问：http://127.0.0.1:8087`);
 
   // 添加热更新
   if (module.hot) {
